@@ -85,8 +85,8 @@
   "sources": {
     "ad-domainset": {
       "attribution": "SukkaW/Surge; AGPL-3.0; https://github.com/SukkaW/Surge",
-      "count": 146303,
-      "sha256": "0f0fb203678c1f3f869175d78f2bd8e54c4c3d3367a37225526018d8078f38be",
+      "count": 146489,
+      "sha256": "71f54e0901a53d13291f6ecd56327446a51d287e4455d329dd1c1f0d811b9cd7",
       "url": "https://ruleset.skk.moe/List/domainset/reject.conf"
     },
     "ad-extra": {
