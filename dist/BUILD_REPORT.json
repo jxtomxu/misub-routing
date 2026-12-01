@@ -4,7 +4,7 @@
     "shadowrocket": "DNS host overrides and rule-set based DNS overrides are not generated"
   },
   "cross_source_duplicates": {
-    "different_policy": 930,
+    "different_policy": 931,
     "handling": "preserved to retain first-match priority",
     "same_policy": 563
   },
@@ -85,20 +85,20 @@
   "sources": {
     "ad-domainset": {
       "attribution": "SukkaW/Surge; AGPL-3.0; https://github.com/SukkaW/Surge",
-      "count": 146489,
-      "sha256": "71f54e0901a53d13291f6ecd56327446a51d287e4455d329dd1c1f0d811b9cd7",
+      "count": 148899,
+      "sha256": "4371160b99f3dd1147dc89f80d62afeed57cddab470fc97aac853ea18d893b0e",
       "url": "https://ruleset.skk.moe/List/domainset/reject.conf"
     },
     "ad-extra": {
       "attribution": "SukkaW/Surge; AGPL-3.0; https://github.com/SukkaW/Surge",
-      "count": 374,
-      "sha256": "a20731d45036217728e6324ac46acc34cf1b0ab077b63424c24fc500aa7a7d12",
+      "count": 373,
+      "sha256": "0c488325a999d070bc3c8e1be59c6b3a0ee3e787ec78991a4cb2a831503cb438",
       "url": "https://ruleset.skk.moe/List/non_ip/reject.conf"
     },
     "ai": {
       "attribution": "EAlyce/conf; MIT; https://github.com/EAlyce/conf",
-      "count": 421,
-      "sha256": "c4f831896ca517c77a4545684232251e0b923051537bfcdb4e2816bc2391b7e8",
+      "count": 422,
+      "sha256": "2fbe7fa6acceb8836484c556af566568b85ebd2f5314ae806493f1dc101291c2",
       "url": "https://raw.githubusercontent.com/EAlyce/conf/refs/heads/main/Rule/OpenAI.list"
     },
     "apple": {
