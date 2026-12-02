@@ -1,6 +1,5 @@
 # Source: https://raw.githubusercontent.com/EAlyce/conf/refs/heads/main/Rule/OpenAI.list
 # Attribution: EAlyce/conf; MIT; https://github.com/EAlyce/conf
-HOST,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe,Intelligence
 HOST,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe,Intelligence
 HOST,ai.developer.meta.com,Intelligence
 HOST,ai.google.dev,Intelligence
@@ -253,6 +252,7 @@ HOST-SUFFIX,grok.com,Intelligence
 HOST-SUFFIX,grok.x.com,Intelligence
 HOST-SUFFIX,grokbot.com,Intelligence
 HOST-SUFFIX,grokipedia.com,Intelligence
+HOST-SUFFIX,grokusercontent.com,Intelligence
 HOST-SUFFIX,groq.com,Intelligence
 HOST-SUFFIX,gspe1-ssl.ls.apple.com,Intelligence
 HOST-SUFFIX,guzzoni.apple.com,Intelligence
@@ -376,6 +376,7 @@ HOST-SUFFIX,sillylittleguy.org,Intelligence
 HOST-SUFFIX,smoot.apple.com,Intelligence
 HOST-SUFFIX,sora.com,Intelligence
 HOST-SUFFIX,sourcegraph.com,Intelligence
+HOST-SUFFIX,spacexsi.com,Intelligence
 HOST-SUFFIX,spicywriter.com,Intelligence
 HOST-SUFFIX,sso.amazonaws.com,Intelligence
 HOST-SUFFIX,stability.ai,Intelligence
