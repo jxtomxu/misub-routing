@@ -3,10 +3,8 @@
 HOST,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe,Intelligence
 HOST,ai.developer.meta.com,Intelligence
 HOST,ai.google.dev,Intelligence
-HOST,ai.meta.com,Intelligence
 HOST,aicode.googleapis.com,Intelligence
 HOST,aida.googleapis.com,Intelligence
-HOST,aidemos.meta.com,Intelligence
 HOST,aisandbox-pa.googleapis.com,Intelligence
 HOST,alkalicore-pa.clients6.google.com,Intelligence
 HOST,alkalimakersuite-pa.clients6.google.com,Intelligence
@@ -106,9 +104,11 @@ HOST-SUFFIX,ai.azure.com,Intelligence
 HOST-SUFFIX,ai.cloudflare.com,Intelligence
 HOST-SUFFIX,ai.com,Intelligence
 HOST-SUFFIX,ai.google.dev,Intelligence
+HOST-SUFFIX,ai.meta.com,Intelligence
 HOST-SUFFIX,ai.studio,Intelligence
 HOST-SUFFIX,aicode.googleapis.com,Intelligence
 HOST-SUFFIX,aida.googleapis.com,Intelligence
+HOST-SUFFIX,aidemos.meta.com,Intelligence
 HOST-SUFFIX,aisandbox-pa.googleapis.com,Intelligence
 HOST-SUFFIX,aistudio.google.com,Intelligence
 HOST-SUFFIX,algolia.net,Intelligence
@@ -403,6 +403,7 @@ HOST-SUFFIX,typesafe.ai,Intelligence
 HOST-SUFFIX,udio.com,Intelligence
 HOST-SUFFIX,v0.app,Intelligence
 HOST-SUFFIX,v0.dev,Intelligence
+HOST-SUFFIX,vibes.ai,Intelligence
 HOST-SUFFIX,windsurf.build,Intelligence
 HOST-SUFFIX,windsurf.com,Intelligence
 HOST-SUFFIX,x.ai,Intelligence
