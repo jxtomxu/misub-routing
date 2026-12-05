@@ -4,9 +4,9 @@
     "shadowrocket": "DNS host overrides and rule-set based DNS overrides are not generated"
   },
   "cross_source_duplicates": {
-    "different_policy": 931,
+    "different_policy": 930,
     "handling": "preserved to retain first-match priority",
-    "same_policy": 563
+    "same_policy": 562
   },
   "duplicates": {
     "mihomo": {
@@ -85,14 +85,14 @@
   "sources": {
     "ad-domainset": {
       "attribution": "SukkaW/Surge; AGPL-3.0; https://github.com/SukkaW/Surge",
-      "count": 149067,
-      "sha256": "8a1c915ba461fb38c37ab18ec9c8c0d7a5b2be76b987c708fb5a80b2bacf601b",
+      "count": 149301,
+      "sha256": "697f47d5978d6dd04971d88555eef59b6e3aacf677da058441ecc23c201aef1b",
       "url": "https://ruleset.skk.moe/List/domainset/reject.conf"
     },
     "ad-extra": {
       "attribution": "SukkaW/Surge; AGPL-3.0; https://github.com/SukkaW/Surge",
-      "count": 373,
-      "sha256": "0c488325a999d070bc3c8e1be59c6b3a0ee3e787ec78991a4cb2a831503cb438",
+      "count": 371,
+      "sha256": "3468ee4c9bd38e551c9e9f76af502ea55312d5001791f6ab5736658fad28ebb8",
       "url": "https://ruleset.skk.moe/List/non_ip/reject.conf"
     },
     "ai": {

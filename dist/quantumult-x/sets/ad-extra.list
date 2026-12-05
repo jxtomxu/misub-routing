@@ -64,7 +64,6 @@ HOST-SUFFIX,lambda-ix.net,reject
 HOST-SUFFIX,net.mydays.de,reject
 HOST-SUFFIX,newzgames.com,reject
 HOST-SUFFIX,notifysrv.com,reject
-HOST-SUFFIX,p2ptun.qq.com,reject
 HOST-SUFFIX,thecodeil.com,reject
 HOST-SUFFIX,bright-sdk.com,reject
 HOST-SUFFIX,brightdata.com,reject
@@ -73,7 +72,6 @@ HOST,dns2.q2cdn.com,reject
 HOST,hdns.ksyun.com,reject
 HOST,log.mmstat.com,reject
 HOST-SUFFIX,mynextphone.io,reject
-HOST,tp2p.kg.qq.com,reject
 HOST-SUFFIX,wakuwaku.ne.jp,reject
 HOST-SUFFIX,advertising.com,reject
 HOST-SUFFIX,cnzz.mmstat.com,reject
