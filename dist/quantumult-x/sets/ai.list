@@ -73,6 +73,8 @@ HOST,makersuite.google.com,Intelligence
 HOST,notebooklm-pa.googleapis.com,Intelligence
 HOST,notebooklm.googleapis.com,Intelligence
 HOST,o1158394.ingest.us.sentry.io,Intelligence
+HOST,o207216.ingest.sentry.io,Intelligence
+HOST,o207216.ingest.us.sentry.io,Intelligence
 HOST,o33249.ingest.sentry.io,Intelligence
 HOST,o33249.ingest.us.sentry.io,Intelligence
 HOST,odc.officeapps.live.com,Intelligence
@@ -336,6 +338,7 @@ HOST-SUFFIX,openai.com.cdn.cloudflare.net,Intelligence
 HOST-SUFFIX,openai.org,Intelligence
 HOST-SUFFIX,openaiapi-site.azureedge.net,Intelligence
 HOST-SUFFIX,openaicom.imgix.net,Intelligence
+HOST-SUFFIX,openaimerge.com,Intelligence
 HOST-SUFFIX,openart.ai,Intelligence
 HOST-SUFFIX,openclaw.ai,Intelligence
 HOST-SUFFIX,opencode.ai,Intelligence
@@ -368,6 +371,7 @@ HOST-SUFFIX,replit.dev,Intelligence
 HOST-SUFFIX,robinfrontend-pa.googleapis.com,Intelligence
 HOST-SUFFIX,runway.com,Intelligence
 HOST-SUFFIX,runwayml.com,Intelligence
+HOST-SUFFIX,searchgpt.com,Intelligence
 HOST-SUFFIX,segment.io,Intelligence
 HOST-SUFFIX,sentry.io,Intelligence
 HOST-SUFFIX,sf16-short-sg.bytedapm.com,Intelligence
