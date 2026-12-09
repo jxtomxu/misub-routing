@@ -272,6 +272,13 @@ HOST-KEYWORD,load.tracking.,reject
 HOST-KEYWORD,-mktg.vodafone.com,reject
 HOST-KEYWORD,-business.vodafone.com,reject
 HOST-KEYWORD,-ss.checkoutera.com,reject
+HOST-KEYWORD,thegreatesthits.,reject
+HOST-KEYWORD,load.gtm.,reject
+HOST-KEYWORD,load.sgtm.,reject
+HOST-KEYWORD,load.ss.,reject
+HOST-KEYWORD,load.sst.,reject
+HOST-KEYWORD,load.ssgtm.,reject
+HOST-KEYWORD,load.stape.,reject
 HOST-KEYWORD,wxsnsdy,reject
 HOST-KEYWORD,-fin.meituan.com,reject
 HOST-KEYWORD,adwords,reject
