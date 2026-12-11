@@ -4,7 +4,7 @@
     "shadowrocket": "DNS host overrides and rule-set based DNS overrides are not generated"
   },
   "cross_source_duplicates": {
-    "different_policy": 931,
+    "different_policy": 933,
     "handling": "preserved to retain first-match priority",
     "same_policy": 562
   },
@@ -85,8 +85,8 @@
   "sources": {
     "ad-domainset": {
       "attribution": "SukkaW/Surge; AGPL-3.0; https://github.com/SukkaW/Surge",
-      "count": 148354,
-      "sha256": "23fe6479a6cb7d55ce428f48d4258e756ce2aef1f6d16cf8a1bb10cb1cdadf58",
+      "count": 148501,
+      "sha256": "05cceb2b78871e6a0a658a2ffbba59c1c727b686315f707248105433711f3b60",
       "url": "https://ruleset.skk.moe/List/domainset/reject.conf"
     },
     "ad-extra": {
@@ -97,8 +97,8 @@
     },
     "ai": {
       "attribution": "EAlyce/conf; MIT; https://github.com/EAlyce/conf",
-      "count": 428,
-      "sha256": "90c3bdeedd1d8a8d5ed95cdf4b4e44cb7bd5d56a03f8cc97903e11958752aac7",
+      "count": 430,
+      "sha256": "333c5215cb94d133a186ab3f653c38a1515a79acc898801e97aadaa6e90d5652",
       "url": "https://raw.githubusercontent.com/EAlyce/conf/refs/heads/main/Rule/OpenAI.list"
     },
     "apple": {

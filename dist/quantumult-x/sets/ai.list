@@ -360,6 +360,8 @@ HOST-SUFFIX,proactivebackend-pa.googleapis.com,Intelligence
 HOST-SUFFIX,q.eu-central-1.amazonaws.com,Intelligence
 HOST-SUFFIX,q.us-east-1.amazonaws.com,Intelligence
 HOST-SUFFIX,qoder.com,Intelligence
+HOST-SUFFIX,qwen.ai,Intelligence
+HOST-SUFFIX,qwenlm.ai,Intelligence
 HOST-SUFFIX,recraft.ai,Intelligence
 HOST-SUFFIX,repl.co,Intelligence
 HOST-SUFFIX,repl.it,Intelligence
