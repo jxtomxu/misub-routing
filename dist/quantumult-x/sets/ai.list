@@ -3,10 +3,14 @@
 HOST,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe,Intelligence
 HOST,ai.developer.meta.com,Intelligence
 HOST,ai.google.dev,Intelligence
+HOST,aicode.clients.google.com,Intelligence
+HOST,aicode.clients6.google.com,Intelligence
 HOST,aicode.googleapis.com,Intelligence
 HOST,aida.googleapis.com,Intelligence
 HOST,aisandbox-pa.googleapis.com,Intelligence
+HOST,alkalicore-pa.clients.google.com,Intelligence
 HOST,alkalicore-pa.clients6.google.com,Intelligence
+HOST,alkalimakersuite-pa.clients.google.com,Intelligence
 HOST,alkalimakersuite-pa.clients6.google.com,Intelligence
 HOST,anthropic-com.ghost.io,Intelligence
 HOST,anthropic.auth0.com,Intelligence
@@ -15,6 +19,7 @@ HOST,antigravity-pa.googleapis.com,Intelligence
 HOST,antigravity-unleash.goog,Intelligence
 HOST,antigravity.google,Intelligence
 HOST,antigravity.googleapis.com,Intelligence
+HOST,antigravity.static.usercontent.goog,Intelligence
 HOST,api.cloudflare.com,Intelligence
 HOST,api.github.com,Intelligence
 HOST,api.jetbrains.ai,Intelligence
@@ -98,6 +103,7 @@ HOST,server.self-serve.windsurf.com,Intelligence
 HOST,static.cloudflareinsights.com,Intelligence
 HOST,storage.googleapis.com,Intelligence
 HOST,sydney.bing.com,Intelligence
+HOST,webchannel-alkalimakersuite-pa.clients.google.com,Intelligence
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,Intelligence
 HOST,www.bing.com,Intelligence
 HOST-SUFFIX,abtestvm-sg.bytedance.com,Intelligence
@@ -361,6 +367,7 @@ HOST-SUFFIX,q.eu-central-1.amazonaws.com,Intelligence
 HOST-SUFFIX,q.us-east-1.amazonaws.com,Intelligence
 HOST-SUFFIX,qoder.com,Intelligence
 HOST-SUFFIX,qwen.ai,Intelligence
+HOST-SUFFIX,qwen.com,Intelligence
 HOST-SUFFIX,qwenlm.ai,Intelligence
 HOST-SUFFIX,recraft.ai,Intelligence
 HOST-SUFFIX,repl.co,Intelligence
