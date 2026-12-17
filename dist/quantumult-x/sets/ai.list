@@ -344,6 +344,7 @@ HOST-SUFFIX,openai.com.cdn.cloudflare.net,Intelligence
 HOST-SUFFIX,openai.org,Intelligence
 HOST-SUFFIX,openaiapi-site.azureedge.net,Intelligence
 HOST-SUFFIX,openaicom.imgix.net,Intelligence
+HOST-SUFFIX,openaifoundation.org,Intelligence
 HOST-SUFFIX,openaimerge.com,Intelligence
 HOST-SUFFIX,openart.ai,Intelligence
 HOST-SUFFIX,openclaw.ai,Intelligence
@@ -401,6 +402,7 @@ HOST-SUFFIX,suno.ai,Intelligence
 HOST-SUFFIX,suno.com,Intelligence
 HOST-SUFFIX,synthesia.io,Intelligence
 HOST-SUFFIX,syntx.ai,Intelligence
+HOST-SUFFIX,tabbit.ai,Intelligence
 HOST-SUFFIX,tabnine.com,Intelligence
 HOST-SUFFIX,talkai.info,Intelligence
 HOST-SUFFIX,tapnow.ai,Intelligence

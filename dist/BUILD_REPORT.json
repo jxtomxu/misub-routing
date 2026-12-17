@@ -6,7 +6,7 @@
   "cross_source_duplicates": {
     "different_policy": 933,
     "handling": "preserved to retain first-match priority",
-    "same_policy": 562
+    "same_policy": 561
   },
   "duplicates": {
     "mihomo": {
@@ -85,20 +85,20 @@
   "sources": {
     "ad-domainset": {
       "attribution": "SukkaW/Surge; AGPL-3.0; https://github.com/SukkaW/Surge",
-      "count": 151570,
-      "sha256": "689bd3ec3f94726de244003925d1d5cad8a7ecc1aecff76912aa298251db3aee",
+      "count": 151742,
+      "sha256": "7c631b2408888f46a350f8b6581ab89fed14512a8e8c6d1a3c17de977805eed9",
       "url": "https://ruleset.skk.moe/List/domainset/reject.conf"
     },
     "ad-extra": {
       "attribution": "SukkaW/Surge; AGPL-3.0; https://github.com/SukkaW/Surge",
-      "count": 378,
-      "sha256": "8db07ba36be0826fdde4a829f5910b9a6381265e2dec0bfdadb35fc6fba0754e",
+      "count": 377,
+      "sha256": "e35d7d685c4bdf41d92fbe798fa5c61b4658b69438dc69f689c716b94951c1b5",
       "url": "https://ruleset.skk.moe/List/non_ip/reject.conf"
     },
     "ai": {
       "attribution": "EAlyce/conf; MIT; https://github.com/EAlyce/conf",
-      "count": 438,
-      "sha256": "7efcdece60668b015f02998122526203a898646709602dbd005e911bcce98d21",
+      "count": 440,
+      "sha256": "dfc3750e95176e7109ab77fde65c00cc78e937cc2491401434a61498628fdd83",
       "url": "https://raw.githubusercontent.com/EAlyce/conf/refs/heads/main/Rule/OpenAI.list"
     },
     "apple": {
