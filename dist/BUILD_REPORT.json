@@ -85,8 +85,8 @@
   "sources": {
     "ad-domainset": {
       "attribution": "SukkaW/Surge; AGPL-3.0; https://github.com/SukkaW/Surge",
-      "count": 152187,
-      "sha256": "589bb564b85c7d5a1953d6e580d935163f561c58dc80af29ec7d492e5b6b8f54",
+      "count": 152349,
+      "sha256": "fa5a0705ddc6f508dfa26fb619eba742b07a82a6c72f7b0de0631d2339598ad4",
       "url": "https://ruleset.skk.moe/List/domainset/reject.conf"
     },
     "ad-extra": {
@@ -97,8 +97,8 @@
     },
     "ai": {
       "attribution": "EAlyce/conf; MIT; https://github.com/EAlyce/conf",
-      "count": 441,
-      "sha256": "86c45238c6669b48470839165bd8a5ff746ce267e5ff95e77b57de4d07dc498e",
+      "count": 463,
+      "sha256": "ed723b016ba0e6b1014d203d453fed734a03a2887102f220faa33f9d18ffd357",
       "url": "https://raw.githubusercontent.com/EAlyce/conf/refs/heads/main/Rule/OpenAI.list"
     },
     "apple": {

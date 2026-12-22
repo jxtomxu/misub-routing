@@ -1,5 +1,6 @@
 # Source: https://raw.githubusercontent.com/EAlyce/conf/refs/heads/main/Rule/OpenAI.list
 # Attribution: EAlyce/conf; MIT; https://github.com/EAlyce/conf
+HOST,ai-gateway.vercel.sh,Intelligence
 HOST,ai.developer.meta.com,Intelligence
 HOST,ai.google.dev,Intelligence
 HOST,aicode.clients.google.com,Intelligence
@@ -21,6 +22,7 @@ HOST,antigravity.googleapis.com,Intelligence
 HOST,antigravity.static.usercontent.goog,Intelligence
 HOST,api.cloudflare.com,Intelligence
 HOST,api.github.com,Intelligence
+HOST,api.inferera.com,Intelligence
 HOST,api.jetbrains.ai,Intelligence
 HOST,api.msn.com,Intelligence
 HOST,api.statsig.com,Intelligence
@@ -35,13 +37,18 @@ HOST,appsgenaiserver-pa.googleapis.com,Intelligence
 HOST,assets.msn.com,Intelligence
 HOST,aws-language-servers.us-east-1.amazonaws.com,Intelligence
 HOST,aws-toolkit-language-servers.amazonaws.com,Intelligence
+HOST,bing-shopping.microsoft-falcon.io,Intelligence
 HOST,bridge.claudeusercontent.com,Intelligence
 HOST,browser-intake-datadoghq.com,Intelligence
 HOST,browser-intake-us5-datadoghq.com,Intelligence
+HOST,build.nvidia.com,Intelligence
 HOST,cdn.growthbook.io,Intelligence
 HOST,cdn.usefathom.com,Intelligence
+HOST,cdn.workos.com,Intelligence
+HOST,challenges.cloudflare.com,Intelligence
 HOST,chat.openai.com.cdn.cloudflare.net,Intelligence
 HOST,claude.site,Intelligence
+HOST,client-api.arkoselabs.com,Intelligence
 HOST,client-telemetry.us-east-1.amazonaws.com,Intelligence
 HOST,cloud.zed.dev,Intelligence
 HOST,cloudaicompanion.googleapis.com,Intelligence
@@ -49,6 +56,7 @@ HOST,cloudcode-pa.googleapis.com,Intelligence
 HOST,codewhisperer.us-east-1.amazonaws.com,Intelligence
 HOST,cognito-identity.us-east-1.amazonaws.com,Intelligence
 HOST,copilot-proxy.githubusercontent.com,Intelligence
+HOST,copilot-reports.github.com,Intelligence
 HOST,copilot-telemetry-service.githubusercontent.com,Intelligence
 HOST,copilot-telemetry.githubusercontent.com,Intelligence
 HOST,copilot-workspace.githubnext.com,Intelligence
@@ -56,7 +64,11 @@ HOST,copilotprodattachments.blob.core.windows.net,Intelligence
 HOST,cp4.cloudflare.com,Intelligence
 HOST,daily-cloudcode-pa.googleapis.com,Intelligence
 HOST,daily-cloudcode-pa.sandbox.googleapis.com,Intelligence
+HOST,default.exp-tas.com,Intelligence
 HOST,developer.meta.com,Intelligence
+HOST,edgeservices.bing.com,Intelligence
+HOST,forwarder.workos.com,Intelligence
+HOST,frontend-apps-multi-region.workos.com,Intelligence
 HOST,gateway.ai.cloudflare.com,Intelligence
 HOST,gateway.bingviz.microsoft.net,Intelligence
 HOST,gateway.bingviz.microsoftapp.net,Intelligence
@@ -68,8 +80,10 @@ HOST,guzzoni.apple.com,Intelligence
 HOST,http-intake.logs.us5.datadoghq.com,Intelligence
 HOST,idetoolkits-hostedfiles.amazonaws.com,Intelligence
 HOST,idetoolkits.amazonwebservices.com,Intelligence
+HOST,images.workoscdn.com,Intelligence
 HOST,imagine.meta.com,Intelligence
-HOST,in.appcenter.ms,Intelligence
+HOST,integrate.api.nvidia.com,Intelligence
+HOST,js.stripe.com,Intelligence
 HOST,jules.google.com,Intelligence
 HOST,llama.developer.meta.com,Intelligence
 HOST,location.microsoft.com,Intelligence
@@ -89,22 +103,31 @@ HOST,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,Intelligence
 HOST,openaicom.imgix.net,Intelligence
 HOST,openaicomproductionae4b.blob.core.windows.net,Intelligence
 HOST,openrouter.ai,Intelligence
+HOST,origin-tracker.githubusercontent.com,Intelligence
 HOST,ppl-ai-file-upload.s3.amazonaws.com,Intelligence
 HOST,pplx-res.cloudinary.com,Intelligence
+HOST,production-copilot-host-austriaeast.webpubsub.azure.com,Intelligence
+HOST,production-copilot-host-centralus-02.webpubsub.azure.com,Intelligence
+HOST,production-copilot-host-centralus.webpubsub.azure.com,Intelligence
+HOST,production-copilot-host-eastasia.webpubsub.azure.com,Intelligence
 HOST,production-copilot-host-westus.webpubsub.azure.com,Intelligence
+HOST,production-copilot-host-westus3.webpubsub.azure.com,Intelligence
+HOST,production-copilot-host.webpubsub.azure.com,Intelligence
 HOST,production-openaicom-storage.azureedge.net,Intelligence
 HOST,q-developer-integration.us-east-1.api.aws,Intelligence
 HOST,robinfrontend-pa.googleapis.com,Intelligence
-HOST,self.events.data.microsoft.com,Intelligence
 HOST,servd-anthropic-website.b-cdn.net,Intelligence
 HOST,server.codeium.com,Intelligence
 HOST,server.self-serve.windsurf.com,Intelligence
+HOST,setup.workos.com,Intelligence
 HOST,static.cloudflareinsights.com,Intelligence
 HOST,storage.googleapis.com,Intelligence
 HOST,sydney.bing.com,Intelligence
 HOST,webchannel-alkalimakersuite-pa.clients.google.com,Intelligence
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,Intelligence
+HOST,workos.imgix.net,Intelligence
 HOST,www.bing.com,Intelligence
+HOST-SUFFIX,302.ai,Intelligence
 HOST-SUFFIX,abtestvm-sg.bytedance.com,Intelligence
 HOST-SUFFIX,agentclientprotocol.com,Intelligence
 HOST-SUFFIX,ai.azure.com,Intelligence
@@ -116,6 +139,7 @@ HOST-SUFFIX,ai.studio,Intelligence
 HOST-SUFFIX,aicode.googleapis.com,Intelligence
 HOST-SUFFIX,aida.googleapis.com,Intelligence
 HOST-SUFFIX,aidemos.meta.com,Intelligence
+HOST-SUFFIX,aihubmix.com,Intelligence
 HOST-SUFFIX,aisandbox-pa.googleapis.com,Intelligence
 HOST-SUFFIX,aistudio.google.com,Intelligence
 HOST-SUFFIX,algolia.net,Intelligence
@@ -130,7 +154,6 @@ HOST-SUFFIX,antigravity.google,Intelligence
 HOST-SUFFIX,antigravity.google.com,Intelligence
 HOST-SUFFIX,antspace.dev,Intelligence
 HOST-SUFFIX,anythingllm.com,Intelligence
-HOST-SUFFIX,api.microsoftapp.net,Intelligence
 HOST-SUFFIX,api.revenuecat.com,Intelligence
 HOST-SUFFIX,api.statsig.com,Intelligence
 HOST-SUFFIX,apis.google.com,Intelligence
@@ -146,7 +169,6 @@ HOST-SUFFIX,awsapps.com,Intelligence
 HOST-SUFFIX,awsstatic.com,Intelligence
 HOST-SUFFIX,bard.google.com,Intelligence
 HOST-SUFFIX,bfl.ai,Intelligence
-HOST-SUFFIX,bing-shopping.microsoft-falcon.io,Intelligence
 HOST-SUFFIX,bolt.new,Intelligence
 HOST-SUFFIX,bytegate-sg.byteintlapi.com,Intelligence
 HOST-SUFFIX,byteoversea.com,Intelligence
@@ -222,7 +244,6 @@ HOST-SUFFIX,dify.ai,Intelligence
 HOST-SUFFIX,dola.com,Intelligence
 HOST-SUFFIX,dreamgen.com,Intelligence
 HOST-SUFFIX,duck.ai,Intelligence
-HOST-SUFFIX,edgeservices.bing.com,Intelligence
 HOST-SUFFIX,eigent.ai,Intelligence
 HOST-SUFFIX,elevenlabs.com,Intelligence
 HOST-SUFFIX,elevenlabs.io,Intelligence
@@ -284,6 +305,7 @@ HOST-SUFFIX,kilo.ai,Intelligence
 HOST-SUFFIX,kilo.codes,Intelligence
 HOST-SUFFIX,kimi.ai,Intelligence
 HOST-SUFFIX,kiro.dev,Intelligence
+HOST-SUFFIX,kling.ai,Intelligence
 HOST-SUFFIX,labs.google,Intelligence
 HOST-SUFFIX,labs.google.com,Intelligence
 HOST-SUFFIX,labstailwind.pa.googleapis.com,Intelligence
@@ -421,6 +443,7 @@ HOST-SUFFIX,undetectable.ai,Intelligence
 HOST-SUFFIX,v0.app,Intelligence
 HOST-SUFFIX,v0.dev,Intelligence
 HOST-SUFFIX,vibes.ai,Intelligence
+HOST-SUFFIX,voyageai.com,Intelligence
 HOST-SUFFIX,windsurf.build,Intelligence
 HOST-SUFFIX,windsurf.com,Intelligence
 HOST-SUFFIX,x.ai,Intelligence
@@ -430,7 +453,6 @@ HOST-SUFFIX,youmind.com,Intelligence
 HOST-SUFFIX,youmind.site,Intelligence
 HOST-SUFFIX,zed.dev,Intelligence
 HOST-WILDCARD,scontent-*.xx.fbcdn.net,Intelligence
-IP-ASN,14061,Intelligence,no-resolve
 IP-ASN,20473,Intelligence,no-resolve
 IP-ASN,399358,Intelligence,no-resolve
 IP-ASN,401518,Intelligence,no-resolve
