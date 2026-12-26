@@ -14,6 +14,8 @@ HOST,alkalicore-pa.clients.google.com,Intelligence
 HOST,alkalicore-pa.clients6.google.com,Intelligence
 HOST,alkalimakersuite-pa.clients.google.com,Intelligence
 HOST,alkalimakersuite-pa.clients6.google.com,Intelligence
+HOST,alkalimakersuiteapplets.pa.clients.google.com,Intelligence
+HOST,alkalimakersuiteapplets.pa.clients6.google.com,Intelligence
 HOST,anthropic-com.ghost.io,Intelligence
 HOST,anthropic.auth0.com,Intelligence
 HOST,anthropic.com.cdn.cloudflare.net,Intelligence
@@ -106,6 +108,7 @@ HOST,js.stripe.com,Intelligence
 HOST,jules.google.com,Intelligence
 HOST,kieai.redpandaai.co,Intelligence
 HOST,labs.google,Intelligence
+HOST,labstailwind.pa.googleapis.com,Intelligence
 HOST,llama.developer.meta.com,Intelligence
 HOST,location.microsoft.com,Intelligence
 HOST,makersuite.google.com,Intelligence
@@ -176,6 +179,7 @@ HOST-SUFFIX,agentclientprotocol.com,Intelligence
 HOST-SUFFIX,ai.azure.com,Intelligence
 HOST-SUFFIX,ai.cloudflare.com,Intelligence
 HOST-SUFFIX,ai.com,Intelligence
+HOST-SUFFIX,ai.dev,Intelligence
 HOST-SUFFIX,ai.google.dev,Intelligence
 HOST-SUFFIX,ai.meta.com,Intelligence
 HOST-SUFFIX,ai.studio,Intelligence
