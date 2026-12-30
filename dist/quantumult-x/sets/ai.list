@@ -19,6 +19,7 @@ HOST,alkalimakersuiteapplets.pa.clients6.google.com,Intelligence
 HOST,anthropic-com.ghost.io,Intelligence
 HOST,anthropic.auth0.com,Intelligence
 HOST,anthropic.com.cdn.cloudflare.net,Intelligence
+HOST,antigravity-cli-auto-updater-974169037036.us-central1.run.app,Intelligence
 HOST,antigravity-pa.googleapis.com,Intelligence
 HOST,antigravity-unleash.goog,Intelligence
 HOST,antigravity.google,Intelligence
@@ -105,11 +106,13 @@ HOST,images.workoscdn.com,Intelligence
 HOST,imagine.meta.com,Intelligence
 HOST,img-1336283408.cos.accelerate.myqcloud.com,Intelligence
 HOST,integrate.api.nvidia.com,Intelligence
+HOST,jetski-webchannel.googleapis.com,Intelligence
 HOST,js.stripe.com,Intelligence
 HOST,jules.google.com,Intelligence
 HOST,kieai.redpandaai.co,Intelligence
 HOST,labs.google,Intelligence
 HOST,labstailwind.pa.googleapis.com,Intelligence
+HOST,lh3.googleusercontent.com,Intelligence
 HOST,llama.developer.meta.com,Intelligence
 HOST,location.microsoft.com,Intelligence
 HOST,makersuite.google.com,Intelligence
@@ -160,6 +163,7 @@ HOST,speech.microsoft.com,Intelligence
 HOST,static-oiioii-sg.hogiai.cn,Intelligence
 HOST,static.aiquickdraw.com,Intelligence
 HOST,static.cloudflareinsights.com,Intelligence
+HOST,stitch.googleapis.com,Intelligence
 HOST,storage.googleapis.com,Intelligence
 HOST,sydney.bing.com,Intelligence
 HOST,tempfile.aiquickdraw.com,Intelligence
@@ -340,6 +344,7 @@ HOST-SUFFIX,generativeai.google,Intelligence
 HOST-SUFFIX,generativelanguage.googleapis.com,Intelligence
 HOST-SUFFIX,genspark.ai,Intelligence
 HOST-SUFFIX,githubcopilot.com,Intelligence
+HOST-SUFFIX,google.ai,Intelligence
 HOST-SUFFIX,grammarly.com,Intelligence
 HOST-SUFFIX,grazie.ai,Intelligence
 HOST-SUFFIX,grazie.aws.intellij.net,Intelligence
@@ -518,6 +523,7 @@ HOST-SUFFIX,stability.ai,Intelligence
 HOST-SUFFIX,stableaudio.com,Intelligence
 HOST-SUFFIX,starling.zijieapi.com,Intelligence
 HOST-SUFFIX,statsigapi.net,Intelligence
+HOST-SUFFIX,stitch.google.com,Intelligence
 HOST-SUFFIX,stitch.withgoogle.com,Intelligence
 HOST-SUFFIX,stripe.com,Intelligence
 HOST-SUFFIX,suno.ai,Intelligence
