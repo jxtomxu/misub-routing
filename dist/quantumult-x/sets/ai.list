@@ -43,6 +43,7 @@ HOST,ark-acg-ap-southeast-1.tos-ap-southeast-1.volces.com,Intelligence
 HOST,ark-content-generation-ap-southeast-1.tos-ap-southeast-1.volces.com,Intelligence
 HOST,ark-content-generation-v2-ap-southeast-1.tos-ap-southeast-1.volces.com,Intelligence
 HOST,ark.ap-southeast.bytepluses.com,Intelligence
+HOST,arpeggi-prod-public.s3.us-west-2.amazonaws.com,Intelligence
 HOST,asia-northeast1-texttospeech.googleapis.com,Intelligence
 HOST,asia-southeast1-texttospeech.googleapis.com,Intelligence
 HOST,assets.msn.com,Intelligence
@@ -77,6 +78,10 @@ HOST,copilot-telemetry.githubusercontent.com,Intelligence
 HOST,copilot-workspace.githubnext.com,Intelligence
 HOST,copilotprodattachments.blob.core.windows.net,Intelligence
 HOST,cp4.cloudflare.com,Intelligence
+HOST,d-id-animations-prod.s3.us-west-2.amazonaws.com,Intelligence
+HOST,d-id-clips-prod.s3.us-west-2.amazonaws.com,Intelligence
+HOST,d-id-public-bucket.s3.us-west-2.amazonaws.com,Intelligence
+HOST,d-id-talks-prod.s3.us-west-2.amazonaws.com,Intelligence
 HOST,daily-cloudcode-pa.googleapis.com,Intelligence
 HOST,daily-cloudcode-pa.sandbox.googleapis.com,Intelligence
 HOST,default.exp-tas.com,Intelligence
@@ -149,6 +154,8 @@ HOST,production-copilot-host.webpubsub.azure.com,Intelligence
 HOST,production-openaicom-storage.azureedge.net,Intelligence
 HOST,prompt-to-audio.lovable.app,Intelligence
 HOST,q-developer-integration.us-east-1.api.aws,Intelligence
+HOST,rh-hk-canvas-files.xiaoyaoyou.com,Intelligence
+HOST,rh-hk-images.xiaoyaoyou.com,Intelligence
 HOST,robinfrontend-pa.googleapis.com,Intelligence
 HOST,rum.browser-intake-datadoghq.com,Intelligence
 HOST,runway-static-assets.s3.amazonaws.com,Intelligence
@@ -174,6 +181,7 @@ HOST,us-central1-speechifymobile.cloudfunctions.net,Intelligence
 HOST,us-central1-texttospeech.googleapis.com,Intelligence
 HOST,us-texttospeech.googleapis.com,Intelligence
 HOST,v16-cc.capcut.com,Intelligence
+HOST,weave.figma.com,Intelligence
 HOST,webchannel-alkalimakersuite-pa.clients.google.com,Intelligence
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,Intelligence
 HOST,workos.imgix.net,Intelligence
@@ -181,6 +189,7 @@ HOST,www.bing.com,Intelligence
 HOST,www.clawhub.com,Intelligence
 HOST-SUFFIX,302.ai,Intelligence
 HOST-SUFFIX,abtestvm-sg.bytedance.com,Intelligence
+HOST-SUFFIX,acestudio.ai,Intelligence
 HOST-SUFFIX,agentclientprotocol.com,Intelligence
 HOST-SUFFIX,ai.azure.com,Intelligence
 HOST-SUFFIX,ai.cloudflare.com,Intelligence
@@ -195,6 +204,7 @@ HOST-SUFFIX,aihubmix.com,Intelligence
 HOST-SUFFIX,aisandbox-pa.googleapis.com,Intelligence
 HOST-SUFFIX,aistudio.google.com,Intelligence
 HOST-SUFFIX,aiva.ai,Intelligence
+HOST-SUFFIX,akool.com,Intelligence
 HOST-SUFFIX,algolia.net,Intelligence
 HOST-SUFFIX,ampcode.com,Intelligence
 HOST-SUFFIX,ampworkers.com,Intelligence
@@ -212,7 +222,9 @@ HOST-SUFFIX,api.statsig.com,Intelligence
 HOST-SUFFIX,apis.google.com,Intelligence
 HOST-SUFFIX,apple-relay.fastly-edge.com,Intelligence
 HOST-SUFFIX,apps.mzstatic.com,Intelligence
+HOST-SUFFIX,arcads.ai,Intelligence
 HOST-SUFFIX,arena.ai,Intelligence
+HOST-SUFFIX,arpeggi.io,Intelligence
 HOST-SUFFIX,artificialanalysis.ai,Intelligence
 HOST-SUFFIX,atmeta.com,Intelligence
 HOST-SUFFIX,augmentcode.com,Intelligence
@@ -224,8 +236,11 @@ HOST-SUFFIX,bard.google.com,Intelligence
 HOST-SUFFIX,beatoven.ai,Intelligence
 HOST-SUFFIX,bfl.ai,Intelligence
 HOST-SUFFIX,bolt.new,Intelligence
+HOST-SUFFIX,boomy.com,Intelligence
 HOST-SUFFIX,bytegate-sg.byteintlapi.com,Intelligence
 HOST-SUFFIX,byteoversea.com,Intelligence
+HOST-SUFFIX,captions-cdn.xyz,Intelligence
+HOST-SUFFIX,captions.ai,Intelligence
 HOST-SUFFIX,cartesia.ai,Intelligence
 HOST-SUFFIX,cdn-luma.com,Intelligence
 HOST-SUFFIX,cerebras.ai,Intelligence
@@ -280,6 +295,7 @@ HOST-SUFFIX,copilot.com,Intelligence
 HOST-SUFFIX,copilot.microsoft.com,Intelligence
 HOST-SUFFIX,coze.com,Intelligence
 HOST-SUFFIX,cp4.cloudflare.com,Intelligence
+HOST-SUFFIX,creatify.ai,Intelligence
 HOST-SUFFIX,crewai.com,Intelligence
 HOST-SUFFIX,crixet.com,Intelligence
 HOST-SUFFIX,cursor-cdn.com,Intelligence
@@ -288,6 +304,7 @@ HOST-SUFFIX,cursor.sh,Intelligence
 HOST-SUFFIX,cursorapi.com,Intelligence
 HOST-SUFFIX,cursorvm.com,Intelligence
 HOST-SUFFIX,customvoice.api.speech.microsoft.com,Intelligence
+HOST-SUFFIX,d-id.com,Intelligence
 HOST-SUFFIX,deepgram.com,Intelligence
 HOST-SUFFIX,deepinfra.com,Intelligence
 HOST-SUFFIX,deepmind.com,Intelligence
@@ -327,6 +344,8 @@ HOST-SUFFIX,firefly.adobe.com,Intelligence
 HOST-SUFFIX,firefly.adobe.io,Intelligence
 HOST-SUFFIX,fireworks.ai,Intelligence
 HOST-SUFFIX,fish.audio,Intelligence
+HOST-SUFFIX,flora.ai,Intelligence
+HOST-SUFFIX,florafauna.ai,Intelligence
 HOST-SUFFIX,flova.ai,Intelligence
 HOST-SUFFIX,flow.google,Intelligence
 HOST-SUFFIX,flow.google.com,Intelligence
@@ -360,6 +379,7 @@ HOST-SUFFIX,h2o.ai,Intelligence
 HOST-SUFFIX,hailuoai.video,Intelligence
 HOST-SUFFIX,happyhorse.com,Intelligence
 HOST-SUFFIX,happywan.com,Intelligence
+HOST-SUFFIX,hedra.com,Intelligence
 HOST-SUFFIX,hermes-agent.nousresearch.com,Intelligence
 HOST-SUFFIX,heygen.ai,Intelligence
 HOST-SUFFIX,heygen.com,Intelligence
@@ -384,6 +404,8 @@ HOST-SUFFIX,kilo.ai,Intelligence
 HOST-SUFFIX,kilo.codes,Intelligence
 HOST-SUFFIX,kimi.ai,Intelligence
 HOST-SUFFIX,kiro.dev,Intelligence
+HOST-SUFFIX,kits.ai,Intelligence
+HOST-SUFFIX,kitsstorage.com,Intelligence
 HOST-SUFFIX,kling.ai,Intelligence
 HOST-SUFFIX,krea.ai,Intelligence
 HOST-SUFFIX,labs.google,Intelligence
@@ -393,7 +415,6 @@ HOST-SUFFIX,launchdarkly.com,Intelligence
 HOST-SUFFIX,lcicat.org,Intelligence
 HOST-SUFFIX,lcicollections.org,Intelligence
 HOST-SUFFIX,leonardo.ai,Intelligence
-HOST-SUFFIX,lf3-static.bytednsdoc.com,Intelligence
 HOST-SUFFIX,livekit.cloud,Intelligence
 HOST-SUFFIX,liveperson.net,Intelligence
 HOST-SUFFIX,llama.com,Intelligence
@@ -422,6 +443,7 @@ HOST-SUFFIX,metaaiusercontent.com,Intelligence
 HOST-SUFFIX,metaaivm.com,Intelligence
 HOST-SUFFIX,midjourney.com,Intelligence
 HOST-SUFFIX,minimax.io,Intelligence
+HOST-SUFFIX,mirage.app,Intelligence
 HOST-SUFFIX,mistral.ai,Intelligence
 HOST-SUFFIX,modelcontextprotocol.com,Intelligence
 HOST-SUFFIX,modelcontextprotocol.io,Intelligence
@@ -429,6 +451,7 @@ HOST-SUFFIX,modelcontextprotocol.net,Intelligence
 HOST-SUFFIX,modelcontextprotocol.org,Intelligence
 HOST-SUFFIX,moonshot.ai,Intelligence
 HOST-SUFFIX,mozilla.ai,Intelligence
+HOST-SUFFIX,mubert.com,Intelligence
 HOST-SUFFIX,mureka.ai,Intelligence
 HOST-SUFFIX,murf.ai,Intelligence
 HOST-SUFFIX,muse.ai,Intelligence
@@ -466,6 +489,7 @@ HOST-SUFFIX,openclaw.ai,Intelligence
 HOST-SUFFIX,opencode.ai,Intelligence
 HOST-SUFFIX,openrouter.ai,Intelligence
 HOST-SUFFIX,openspec.dev,Intelligence
+HOST-SUFFIX,opus.pro,Intelligence
 HOST-SUFFIX,otter.ai,Intelligence
 HOST-SUFFIX,oystermercury.top,Intelligence
 HOST-SUFFIX,perplexity.ai,Intelligence
@@ -477,6 +501,7 @@ HOST-SUFFIX,pixverse.ai,Intelligence
 HOST-SUFFIX,plannotator.ai,Intelligence
 HOST-SUFFIX,poe.com,Intelligence
 HOST-SUFFIX,poecdn.net,Intelligence
+HOST-SUFFIX,pollo.ai,Intelligence
 HOST-SUFFIX,pool.ntp.org,Intelligence
 HOST-SUFFIX,pplx.ai,Intelligence
 HOST-SUFFIX,proactivebackend-pa.googleapis.com,Intelligence
@@ -498,6 +523,7 @@ HOST-SUFFIX,replit.app,Intelligence
 HOST-SUFFIX,replit.com,Intelligence
 HOST-SUFFIX,replit.dev,Intelligence
 HOST-SUFFIX,riffusion.com,Intelligence
+HOST-SUFFIX,runninghub.ai,Intelligence
 HOST-SUFFIX,runway.com,Intelligence
 HOST-SUFFIX,runwayml.com,Intelligence
 HOST-SUFFIX,seaart.ai,Intelligence
@@ -521,11 +547,12 @@ HOST-SUFFIX,spicywriter.com,Intelligence
 HOST-SUFFIX,sso.amazonaws.com,Intelligence
 HOST-SUFFIX,stability.ai,Intelligence
 HOST-SUFFIX,stableaudio.com,Intelligence
-HOST-SUFFIX,starling.zijieapi.com,Intelligence
 HOST-SUFFIX,statsigapi.net,Intelligence
 HOST-SUFFIX,stitch.google.com,Intelligence
 HOST-SUFFIX,stitch.withgoogle.com,Intelligence
 HOST-SUFFIX,stripe.com,Intelligence
+HOST-SUFFIX,submagic.co,Intelligence
+HOST-SUFFIX,submagic.pro,Intelligence
 HOST-SUFFIX,suno.ai,Intelligence
 HOST-SUFFIX,suno.com,Intelligence
 HOST-SUFFIX,synthesia.io,Intelligence
@@ -535,6 +562,7 @@ HOST-SUFFIX,tabnine.com,Intelligence
 HOST-SUFFIX,talkai.info,Intelligence
 HOST-SUFFIX,tapnow.ai,Intelligence
 HOST-SUFFIX,tapnow.plus,Intelligence
+HOST-SUFFIX,tdacestudio.com,Intelligence
 HOST-SUFFIX,themeforest.net,Intelligence
 HOST-SUFFIX,together.ai,Intelligence
 HOST-SUFFIX,together.xyz,Intelligence
@@ -542,6 +570,7 @@ HOST-SUFFIX,topview.ai,Intelligence
 HOST-SUFFIX,topviewai.app,Intelligence
 HOST-SUFFIX,trae-api-sg.mchost.guru,Intelligence
 HOST-SUFFIX,trae.ai,Intelligence
+HOST-SUFFIX,traecdn.ai,Intelligence
 HOST-SUFFIX,treblo.com,Intelligence
 HOST-SUFFIX,tripo3d.ai,Intelligence
 HOST-SUFFIX,tron-sg.bytelemon.com,Intelligence
@@ -565,8 +594,10 @@ HOST-SUFFIX,voice.speech.microsoft.com,Intelligence
 HOST-SUFFIX,voyageai.com,Intelligence
 HOST-SUFFIX,wan.video,Intelligence
 HOST-SUFFIX,wavespeed.ai,Intelligence
+HOST-SUFFIX,weavy.ai,Intelligence
 HOST-SUFFIX,windsurf.build,Intelligence
 HOST-SUFFIX,windsurf.com,Intelligence
+HOST-SUFFIX,workbuddy.ai,Intelligence
 HOST-SUFFIX,x.ai,Intelligence
 HOST-SUFFIX,you.com,Intelligence
 HOST-SUFFIX,youmind.ai,Intelligence
